@@ -1,0 +1,41 @@
+body{
+    font-family: sans-serif;
+    background: linear-gradient(#191970,gray) no-repeat center center fixed;
+    text-align: center;
+    color: rgb(142, 133, 216);
+    border-style: solid;
+    border-radius: 5px;
+    border-color: whitesmoke;
+
+}
+button {
+    border-radius: 2px;
+    border: 10px;
+    text-align: center;
+    border-style: solid;
+    border-radius: 5px;
+}
+.me{
+    color: whitesmoke;
+    stroke-width: 5px;
+    stroke: #191970;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+
+}
+img{
+    width:  200px;
+}
+p{
+    display: inline-block;
+    text-align: center;
+
+}
+h1{
+    color: rgb(142, 133, 216);
+
+}
+img{
+    border-radius: 2px;
+    height: 200px;
+}
